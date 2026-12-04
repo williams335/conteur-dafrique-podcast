@@ -416,5 +416,38 @@
   "taille": 1661608,
   "duree": 138.38,
   "parties": 1
+ },
+ {
+  "cle": "excellence-4107ffad-8114-817e-bf3c-d16beefb3cee",
+  "titre": "Bunyoro, 1879 : la césarienne que Felkin a notée",
+  "rubrique": "Excellence",
+  "description": "Bunyoro, 1879 : Robert Felkin, un étudiant en médecine, note une césarienne après laquelle la mère et l'enfant vont bien. Le nom du guérisseur s'est perdu, mais ses gestes ont été écrits. Connaissais-tu cette histoire, oui ou non ?\n\nExcellence africaine, une série de Conteur d'Afrique.",
+  "date": "2026-12-03T12:07:00+01:00",
+  "fichier": "2026-12-03-bunyoro-1879-la-cesarienne-que-felkin-a-notee-c55398.mp3",
+  "taille": 1506433,
+  "duree": 125.45,
+  "parties": 1
+ },
+ {
+  "cle": "conte-40a7ffad-8114-8132-bd7c-dc60a7d8f6a6",
+  "titre": "L'hyène qui voulut voler le veau",
+  "rubrique": "Conte",
+  "description": "L'hyène qui voulut voler le veau.\n\nPartie 1 : Le taureau qui fait des petits\nPartie 2 : Depuis quand le mâle fait-il des petits ?\n\nConte Khassonké (Mali) · recueilli en 1905 · Source : Charles Monteil, 1905\n\nConteur d'Afrique : contes, héros et histoire de l'Afrique, racontés en français.",
+  "date": "2026-12-03T21:00:00+01:00",
+  "fichier": "2026-12-03-l-hyene-qui-voulut-voler-le-veau-1e97f7.mp3",
+  "taille": 2921402,
+  "duree": 243.37,
+  "parties": 2
+ },
+ {
+  "cle": "conte-40a7ffad-8114-813e-b550-ef708834bbf1",
+  "titre": "Litaolané, l'enfant du monde seul",
+  "rubrique": "Conte",
+  "description": "Litaolané, l'enfant du monde seul.\n\nPartie 1 : Le couteau contre le monde\nPartie 2 : La pierre qui sourit\n\nConte Ba-Souto (Lesotho) · recueilli vers 1900 · Source : René Basset, 1903\n\nConteur d'Afrique : contes, héros et histoire de l'Afrique, racontés en français.",
+  "date": "2026-12-03T21:00:00+01:00",
+  "fichier": "2026-12-03-litaolane-l-enfant-du-monde-seul-47788c.mp3",
+  "taille": 3332049,
+  "duree": 277.58,
+  "parties": 2
  }
 ]
