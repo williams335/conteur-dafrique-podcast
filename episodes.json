@@ -493,5 +493,27 @@
   "taille": 1620234,
   "duree": 134.94,
   "parties": 1
+ },
+ {
+  "cle": "conte-40a7ffad-8114-8194-a988-f473c65e8bc9",
+  "titre": "La Tortue et la queue du singe",
+  "rubrique": "Conte",
+  "description": "La Tortue et la queue du singe.\n\nPartie 1 : Ce qui est bon à ramasser\nPartie 2 : Le verdict du juge\n\nConte Yabakalaki-Bakoko (Cameroun) · recueilli en 1903 · Source : René Basset, 1903\n\nConteur d'Afrique : contes, héros et histoire de l'Afrique, racontés en français.",
+  "date": "2026-12-06T21:00:00+01:00",
+  "fichier": "2026-12-06-la-tortue-et-la-queue-du-singe-e909b1.mp3",
+  "taille": 2869015,
+  "duree": 239.0,
+  "parties": 2
+ },
+ {
+  "cle": "excellence-41d7ffad-8114-819c-a2ec-dc8324927ac6",
+  "titre": "Harriet Tubman : le train qui n'avait pas de rails",
+  "rubrique": "Excellence",
+  "description": "Harriet Tubman n'a jamais conduit de vrai train, et pourtant des gens l'ont suivie vers la liberté. Voici ce qui est sûr, et ce qu'on ne sait pas vraiment sur elle. Tu connaissais déjà son nom, oui ou non ?\n\nExcellence africaine, une série de Conteur d'Afrique.",
+  "date": "2026-12-07T12:07:00+01:00",
+  "fichier": "2026-12-07-harriet-tubman-le-train-qui-n-avait-pas-de-rails-b93646.mp3",
+  "taille": 1446198,
+  "duree": 120.44,
+  "parties": 1
  }
 ]
