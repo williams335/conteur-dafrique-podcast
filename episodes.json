@@ -515,5 +515,27 @@
   "taille": 1446198,
   "duree": 120.44,
   "parties": 1
+ },
+ {
+  "cle": "conte-40a7ffad-8114-814f-8ecc-e370dd16acfe",
+  "titre": "La vieille et le sac mystérieux",
+  "rubrique": "Conte",
+  "description": "La vieille et le sac mystérieux.\n\nPartie 1 : Les colliers de ma mère\nPartie 2 : Le piège des enfants\n\nConte Ovambo (Namibie) · recueilli en 1887 · Source : René Basset, 1903\n\nConteur d'Afrique : contes, héros et histoire de l'Afrique, racontés en français.",
+  "date": "2026-12-08T21:00:00+01:00",
+  "fichier": "2026-12-08-la-vieille-et-le-sac-mysterieux-3b98d9.mp3",
+  "taille": 2956195,
+  "duree": 246.27,
+  "parties": 2
+ },
+ {
+  "cle": "conte-40a7ffad-8114-81e9-88b6-fe0b27772171",
+  "titre": "Samory Touré : l'empire insoumis",
+  "rubrique": "Héros",
+  "description": "Samory Touré : l'empire insoumis.\n\nPartie 1 : Le fils qui voulait libérer sa mère\nPartie 2 : L'empire face aux canons français\nPartie 3 : L'insoumis jusqu'au bout\n\nHistoire vraie, malinké (Guinée) · collecté vers 1830–1900 · Source : BlackPast.org (2009) · Source : Encyclopedia.com (s.d.)\n\nConteur d'Afrique : contes, héros et histoire de l'Afrique, racontés en français.",
+  "date": "2026-12-09T17:07:00+01:00",
+  "fichier": "2026-12-09-samory-toure-l-empire-insoumis-e99015.mp3",
+  "taille": 4814757,
+  "duree": 401.16,
+  "parties": 3
  }
 ]
