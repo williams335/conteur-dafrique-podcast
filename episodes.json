@@ -581,5 +581,27 @@
   "taille": 4663361,
   "duree": 388.520249,
   "parties": 3
+ },
+ {
+  "cle": "conte-40a7ffad-8114-819b-92dd-f48321593bce",
+  "titre": "Séètètèlané et l'œuf qui change tout",
+  "rubrique": "Conte",
+  "description": "Séètètèlané et l'œuf qui change tout.\n\nPartie 1 : La femme de l'œuf\nPartie 2 : La nuit où tout disparut\n\nConte Sesouto (Lesotho) · recueilli en 1903 · Source : René Basset, 1903\n\nConteur d'Afrique : contes, héros et histoire de l'Afrique, racontés en français.",
+  "date": "2026-12-18T21:00:00+01:00",
+  "fichier": "2026-12-18-seetetelane-et-l-uf-qui-change-tout-a48afa.mp3",
+  "taille": 3248672,
+  "duree": 270.63,
+  "parties": 2
+ },
+ {
+  "cle": "excellence-4107ffad-8114-816d-9c5f-d07245dfd741",
+  "titre": "Kongo : l'ambassadeur de marbre qui repose à Rome",
+  "rubrique": "Excellence",
+  "description": "Le royaume du Kongo a envoyé Ne Vunda jusqu'à Rome, et son buste y est toujours. Dans cette histoire, certaines choses sont sûres et d'autres restent débattues. Connaissais-tu l'histoire du royaume du Kongo : oui ou non ?\n\nExcellence africaine, une série de Conteur d'Afrique.",
+  "date": "2026-12-19T12:07:00+01:00",
+  "fichier": "2026-12-19-kongo-l-ambassadeur-de-marbre-qui-repose-a-rome-19f2af.mp3",
+  "taille": 1702040,
+  "duree": 141.75,
+  "parties": 1
  }
 ]
