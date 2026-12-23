@@ -647,5 +647,27 @@
   "taille": 1620244,
   "duree": 134.94,
   "parties": 1
+ },
+ {
+  "cle": "conte-40a7ffad-8114-8138-aec7-c95c194632bf",
+  "titre": "Ahmed et la bague des souhaits",
+  "rubrique": "Conte",
+  "description": "Ahmed et la bague des souhaits.\n\nPartie 1 : Le don de la guinnârou\nPartie 2 : L'autre rive\nPartie 3 : Le retour d'Ahmed\n\nConte Peul (Guinée) · recueilli en 1910 à Dubréka · conté par Ousmann Guissé · Source : F.-V. Equilbecq, 1913\n\nConteur d'Afrique : contes, héros et histoire de l'Afrique, racontés en français.",
+  "date": "2026-12-22T21:00:00+01:00",
+  "fichier": "2026-12-22-ahmed-et-la-bague-des-souhaits-475ff6.mp3",
+  "taille": 4842932,
+  "duree": 403.5,
+  "parties": 3
+ },
+ {
+  "cle": "excellence-41d7ffad-8114-812a-80fe-e943db9afd54",
+  "titre": "Afonso, roi du Kongo, écrit au roi du Portugal",
+  "rubrique": "Excellence",
+  "description": "Afonso, roi du Kongo, a écrit au roi du Portugal en 1526, et sa lettre existe encore. Il n'était pas abolitionniste au sens moderne, mais sa voix de roi a traversé les siècles. Connaissais-tu Afonso et le royaume du Kongo ?\n\nExcellence africaine, une série de Conteur d'Afrique.",
+  "date": "2026-12-23T12:07:00+01:00",
+  "fichier": "2026-12-23-afonso-roi-du-kongo-ecrit-au-roi-du-portugal-20412f.mp3",
+  "taille": 1464738,
+  "duree": 121.97,
+  "parties": 1
  }
 ]
