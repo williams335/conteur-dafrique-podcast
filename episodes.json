@@ -680,5 +680,27 @@
   "taille": 1562496,
   "duree": 130.12,
   "parties": 1
+ },
+ {
+  "cle": "conte-40a7ffad-8114-811c-a528-f4b23fed56c5",
+  "titre": "Yaa Asantewaa, la reine qui défia l'Empire",
+  "rubrique": "Héros",
+  "description": "Yaa Asantewaa, la reine qui défia l'Empire.\n\nPartie 1 : La femme qui prit les armes\nPartie 2 : Le front et l'exil\n\nHistoire vraie, Ashanti (Ghana) · recueilli au XXe siècle · Source : blackpast.org (2019) ; · DW Afrique ; Wooster Coll. (2021)\n\nConteur d'Afrique : contes, héros et histoire de l'Afrique, racontés en français.",
+  "date": "2026-12-25T17:07:00+01:00",
+  "fichier": "2026-12-25-yaa-asantewaa-la-reine-qui-defia-l-empire-1490b4.mp3",
+  "taille": 2982235,
+  "duree": 248.44,
+  "parties": 2
+ },
+ {
+  "cle": "excellence-4107ffad-8114-816b-a8a1-c4a409259117",
+  "titre": "La charte du Mandé : un texte sans manuscrit médiéval",
+  "rubrique": "Excellence",
+  "description": "La charte du Mandé n'a aucun manuscrit médiéval connu, et pourtant on la récite encore à Kangaba. Ancienne ou reconstruite, les spécialistes se disputent. Selon toi, une tradition orale compte-t-elle autant qu'un texte écrit ?\n\nExcellence africaine, une série de Conteur d'Afrique.",
+  "date": "2026-12-26T12:07:00+01:00",
+  "fichier": "2026-12-26-la-charte-du-mande-un-texte-sans-manuscrit-medieval-ffabc3.mp3",
+  "taille": 1451899,
+  "duree": 120.91,
+  "parties": 1
  }
 ]
